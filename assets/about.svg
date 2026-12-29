@@ -68,7 +68,7 @@
 </rect>
 <circle cx="57" cy="165" r="15" fill="#251e33"/>
 <g transform="translate(57 165) scale(.85)" fill="none" stroke="#a991d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-3 -6 L-9 0 L-3 6 M3 -6 L9 0 L3 6"/></g>
-<text x="88" y="172" font-size="18" fill="#e9e4f2">I build with AI: Claude and Claude Code</text>
+<text x="88" y="172" font-size="18" fill="#e9e4f2">I build with AI: ChatGPT and Codex</text>
 </g>
 
 <g>
